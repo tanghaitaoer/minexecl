@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 4.2.3)
+set(CMAKE_TOOLCHAIN_FILE "$ENV{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake")
+project(execl LANGUAGES C)
+set(CMAKE_C_STANDARD 23)
+set(CMAKE_C_STANDARD_REQUIRED ON)
+add_executable(execl src/main.c)
+target_compile_options(execl PRIVATE -g -Wall -O0)
