@@ -63,8 +63,10 @@ String_View input={
     .data=content
 };
 while (true) {
-
+    String_View line=sv_chop_by_delim(&input, '\n');
+    if(line.data==NULL){
+        break;
+    }
 }
-printf("hello,world!\n");
 return 0;
 }
