@@ -1,6 +1,7 @@
 # EXECl
 I get this idea while watching Tsoding's live stream.
-```csv
-
+```
+A , B
+1 , 2
 
 ```
